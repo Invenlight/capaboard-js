@@ -1,0 +1,33 @@
+{
+  "name": "capaboard",
+  "version": "0.1.0",
+  "description": "Official JavaScript/TypeScript SDK for Capaboard — AI capabilities as a service",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist", "README.md"],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "test": "node --experimental-vm-modules node_modules/.bin/jest"
+  },
+  "keywords": ["ai", "agent", "dashboard", "capaboard", "llm", "openai", "langchain"],
+  "author": "Capaboard",
+  "license": "MIT",
+  "homepage": "https://capaboard.ai",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Invenlight/capaboard-js"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}
